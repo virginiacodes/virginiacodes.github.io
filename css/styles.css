@@ -65,7 +65,7 @@ a {
   max-height: fit-content;
   position: fixed;
   bottom: -3px;
-  padding-left: 50px;
+  padding-left: 20px;
 }
 
 .nav_item {
@@ -79,7 +79,7 @@ a {
 .icons {
   position: fixed;
   bottom: 0;
-  right: 0;
+  right: 10px;
   display: flex;
   width: 100px;
   justify-content: right;
