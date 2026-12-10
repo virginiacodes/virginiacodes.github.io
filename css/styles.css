@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+a {
+  cursor: none;
+}
+
+.cursor-blend {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+  transition: transform 0.2s ease;
+}
+
+.landing {
+  height: 100vh;
+  background-image: url("../img/website-hero-image.JPG");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: black;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  width: 100vw;
+  height: 50vh;
+  background-image: linear-gradient(to bottom, rgb(33, 33, 33), transparent);
+}
+
+.site_title {
+  z-index: 1;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  font-family: "Manufacturing Consent", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15vw;
+  color: white;
+  text-align: center;
+}
+
+.overlay_nav {
+  position: fixed;
+  bottom: 0;
+  width: 100vw;
+  height: 40vh;
+  background-image: linear-gradient(to top, rgba(33, 33, 33), transparent);
+}
+
+.pages {
+  display: flex;
+  width: 60vw;
+  max-height: fit-content;
+  position: fixed;
+  bottom: -3px;
+  padding-left: 50px;
+}
+
+.nav_item {
+  text-decoration: none;
+  color: white;
+  font-size: 40px;
+  font-family: "Tulpen One", sans-serif;
+  padding: 15px;
+}
+
+.icons {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  width: 100px;
+  justify-content: right;
+}
+
+.fa-brands {
+  color: white;
+  font-size: 30px;
+  margin: 20px;
+}
+
+@media only screen and (max-width: 910px) {
+  body {
+    cursor: auto;
+  }
+
+  .cursor-blend {
+    display: none;
+  }
+
+  .overlay_nav {
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+    height: 40vh;
+  }
+
+  .pages {
+    display: flex;
+    width: 70vw;
+    max-height: fit-content;
+    padding-left: 30px;
+  }
+}
+
+@media only screen and (max-width: 880px) {
+  .site_title {
+    font-size: 20vw;
+    top: 10px;
+  }
+}
+
+@media only screen and (max-width: 710px) {
+  .site_title {
+    font-size: 22vw;
+    top: 10px;
+  }
+
+  .overlay_nav {
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+    height: 150px;
+  }
+
+  .pages {
+    position: relative;
+    width: 100%;
+    max-height: fit-content;
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .icons {
+    position: relative;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .fa-brands {
+    font-size: 30px;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .site_title {
+    font-size: 22vw;
+    top: 10px;
+  }
+}
