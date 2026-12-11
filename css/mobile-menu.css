@@ -1,0 +1,112 @@
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+  display: none;
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  width: 40px;
+  height: 45px;
+  background: transparent;
+  border: none;
+  z-index: 1001;
+  padding: 0;
+}
+
+.menu-toggle span {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  border-radius: 50%;
+  background: rgb(0, 0, 0);
+  left: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.menu-toggle span:nth-child(1) {
+  top: 5px;
+}
+
+.menu-toggle span:nth-child(2) {
+  top: 16px;
+}
+
+.menu-toggle span:nth-child(3) {
+  top: 27px;
+}
+
+/* ANIMATE INTO CROSS */
+
+.menu-toggle.active span:nth-child(1) {
+  transform: translateY(11px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: translateY(-11px) rotate(-45deg);
+}
+
+.menu-toggle.active span {
+  background: rgb(255, 255, 255);
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 668px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .overlay_nav {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+  }
+
+  .overlay_nav.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .pages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-top: 100px;
+  }
+
+  .nav_item {
+    font-size: 2.5rem;
+    color: white;
+  }
+
+  .icons {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 15px;
+  }
+
+  .fa-brands {
+    color: white;
+  }
+}
