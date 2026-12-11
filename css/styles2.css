@@ -26,6 +26,14 @@ body {
   transition: transform 0.2s ease;
 }
 
+iframe {
+  cursor: pointer;
+}
+
+body:has(iframe:hover) .cursor-blend {
+  opacity: 0;
+}
+
 /* NAV */
 
 .overlay {
@@ -80,10 +88,6 @@ body {
   text-align: center;
 }
 
-.production_title {
-  font-size: 13vw;
-}
-
 .about_text {
   margin-left: 20vw;
   margin-right: 20vw;
@@ -96,6 +100,33 @@ body {
 
 .about_paragraph {
   margin-top: 50px;
+}
+
+/* PRODUCTION */
+
+.production_title {
+  font-size: 13vw;
+  margin-bottom: 50px;
+}
+
+.prod_section {
+  margin: 10vw;
+  font-family: "Saira Extra Condensed", sans-serif;
+  margin-top: 150px;
+}
+
+.section_title {
+  font-weight: 600;
+  font-size: 50px;
+}
+
+.prod_item {
+  margin-top: 50px;
+}
+
+.prod_text {
+  margin-top: 20px;
+  text-align: center;
 }
 
 @media only screen and (max-width: 910px) {
@@ -124,6 +155,10 @@ body {
 }
 
 @media only screen and (max-width: 710px) {
+  .overlay {
+    height: 100px;
+  }
+
   .page_title {
     font-size: 22vw;
     top: 10px;
@@ -154,13 +189,27 @@ body {
   }
 }
 
-@media only screen and (max-width: 500px) {
+@media only screen and (max-width: 668px) {
+  a {
+    cursor: pointer;
+  }
   .page_title {
     font-size: 22vw;
-    padding-top: 70px;
+    padding-top: 90px;
   }
 
   .production_title {
-    font-size: 13vw;
+    font-size: 15vw;
+    margin-bottom: 80px;
+  }
+
+  .prod_section {
+    margin: 20px;
+  }
+
+  .section_title {
+    font-weight: 600;
+    font-size: 30px;
+    text-align: center;
   }
 }
