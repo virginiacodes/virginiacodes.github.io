@@ -4,7 +4,7 @@ const menuLinks = document.querySelectorAll(".nav_item");
 
 menuToggle.addEventListener("click", () => {
   const isOpen = menu.classList.toggle("open");
-
+ 
   menuToggle.classList.toggle("active", isOpen);
   menuToggle.setAttribute("aria-expanded", isOpen);
   menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
