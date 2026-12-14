@@ -3,14 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Contact</title>
     <script
       src="https://kit.fontawesome.com/817d6ebd44.js"
       crossorigin="anonymous"
     ></script>
 
     <link rel="stylesheet" href="../css/styles2.css" />
- 
+    <link rel="stylesheet" href="../css/mobile-menu.css" />
+
     <!-- FONTS -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,35 +24,62 @@
   <body>
     <div class="page">
       <div class="overlay"></div>
-      <nav class="pages">
-        <a class="nav_item" href="https://virginiacodes.github.io/">HOME</a>
-        <a class="nav_item" href="../about/">ABOUT</a>
-        <a class="nav_item" href="../production/">PRODUCTION</a>
-        <a class="nav_item" href="../bass/">BASS</a>
-      </nav>
+      <!-- NAV ////////////////////////////////////////////////////////////// -->
+      <div class="overlay_nav">
+        <nav class="pages">
+          <a class="nav_item" href="../index.html">HOME</a>
+          <a class="nav_item" href="../production/">PRODUCTION</a>
+          <a class="nav_item" href="../bass/">BASS</a>
+          <a class="nav_item" href="../contact/">CONTACT</a>
+        </nav>
+        <!-- SOCIALS //////////////////////////////////////////////////////// -->
+        <div class="icons">
+          <a href="https://www.instagram.com/_virgyl_/?hl=en" target="_blank"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/virginia-vee-helmreich-623b89184/"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <a
+            href="https://open.spotify.com/artist/5UyeAfrC6kGcwoCGQKv8XG?si=piFC0NkaQlK63WBi68-ztw"
+            target="_blank"
+            ><i class="fa-brands fa-spotify"></i
+          ></a>
+          <a href="https://soundcloud.com/iamvirgyl" target="_blank"
+            ><i class="fa-brands fa-soundcloud"></i
+          ></a>
+        </div>
+      </div>
+      <!-- PAGE ////////////////////////////////////////////////////////////// -->
       <div class="page_title">CONTACT</div>
-      
-      <div class="icons">
-        <a href="https://www.instagram.com/_virgyl_/?hl=en" target="_blank"
-          ><i class="fa-brands fa-instagram"></i
-        ></a>
-        <a
-          href="https://www.linkedin.com/in/virginia-vee-helmreich-623b89184/"
-          target="_blank"
-          ><i class="fa-brands fa-linkedin"></i
-        ></a>
-        <a
-          href="https://open.spotify.com/artist/5UyeAfrC6kGcwoCGQKv8XG?si=piFC0NkaQlK63WBi68-ztw"
-          target="_blank"
-          ><i class="fa-brands fa-spotify"></i
-        ></a>
-        <a href="https://soundcloud.com/iamvirgyl" target="_blank"
-          ><i class="fa-brands fa-soundcloud"></i
-        ></a>
+    </div>
+    <div class="contact-container">
+      <div class="contact-item">
+        <h1 class="contact-info">send an email to vee@dismallab.com</h1>
+      </div>
+      <div class="contact-item">
+        <h1 class="contact-info">
+          or dm me on Instagram
+          <a
+            href="https://www.instagram.com/_virgyl_/?hl=en"
+            target="_blank"
+            class="contact-ig"
+            >HERE</a
+          >
+        </h1>
       </div>
     </div>
     <!-- CURSOR -->
     <div class="cursor-blend"></div>
     <script src="../scripts/cursor.js"></script>
+    <!-- MOBILE MENU -->
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <script src="../scripts/mobile-menu.js"></script>
   </body>
 </html>
