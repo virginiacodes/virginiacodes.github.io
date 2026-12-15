@@ -7,7 +7,7 @@
 body,
 a {
   cursor: none;
-  text-decoration: none; 
+  text-decoration: none;
 }
 
 body {
@@ -172,6 +172,10 @@ body:has(iframe:hover) .cursor-blend {
   .image-gallery {
     margin-left: 10%;
     margin-right: 10%;
+  }
+
+  .contact-info {
+    font-size: 40px;
   }
 }
 
